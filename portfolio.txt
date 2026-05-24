@@ -1,0 +1,7 @@
+Stock Portfolio
+-------------------
+AAPL - quantity: 2 - investment: 360
+AMZN - quantity: 1 - investment: 145
+TSLA - quantity: 3 - investment: 750
+---------------------
+Total investment value: 1255
